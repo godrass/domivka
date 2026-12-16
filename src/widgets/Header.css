@@ -1,0 +1,58 @@
+﻿.domivka-header {
+  border-bottom: var(--nav-border-width) solid var(--nav-border);
+  background-color: var(--bg-surface);
+}
+
+.domivka-header__inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  min-height: var(--nav-height);
+  padding: var(--space-sm) var(--nav-padding-x);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.domivka-brand {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.domivka-nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.domivka-nav__link {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--nav-link);
+  text-decoration: none;
+  padding-bottom: var(--space-2xs);
+}
+
+.domivka-nav__link--active {
+  color: var(--nav-link-active);
+  border-bottom: var(--tab-underline-width) solid var(--accent-primary);
+}
+
+.domivka-header__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+@media (max-width: 768px) {
+  .domivka-nav {
+    display: none;
+  }
+
+  .domivka-header__inner {
+    padding: var(--space-sm) var(--nav-padding-x-mobile);
+  }
+}
