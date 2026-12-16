@@ -1,0 +1,44 @@
+.ui-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.ui-input-label {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.ui-input {
+  width: 100%;
+  background-color: var(--input-bg);
+  color: var(--text-primary);
+  border: var(--card-border-width) solid var(--input-border);
+  border-radius: var(--input-radius);
+  padding: var(--input-padding-y) var(--input-padding-x);
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  line-height: var(--leading-base);
+}
+
+.ui-input--sm {
+  padding: var(--button-sm-padding-y) var(--input-padding-x);
+  font-size: var(--text-sm);
+}
+
+.ui-input:hover:not(:disabled) {
+  border-color: var(--border-active);
+}
+
+.ui-input:focus-visible {
+  outline: var(--focus-ring-width) solid var(--border-focus);
+  outline-offset: var(--focus-ring-offset);
+  border-color: var(--border-focus);
+}
+
+.ui-input:disabled {
+  background-color: var(--bg-muted);
+  color: var(--text-secondary);
+  cursor: not-allowed;
+}
