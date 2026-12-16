@@ -1,0 +1,30 @@
+﻿.ui-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: var(--card-padding);
+  border-radius: var(--card-radius);
+  border: var(--card-border-width) solid var(--card-border);
+}
+
+.ui-card--surface {
+  background-color: var(--card-bg);
+}
+
+.ui-card--muted {
+  background-color: var(--step-bg);
+}
+
+.ui-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.ui-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
